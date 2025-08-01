@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Arrays and Objects</title>
+</head>
+<body>
+    <div class="container">simple si html</div>
+    <script>
+        let myVar = 34;
+        let myVar2 = "string";
+        let myVar3 = true;
+        let myVar4 = null;
+        let myVar5 = undefined;
+
+      //OBJECT-
+        // let employee = {
+        //     name: "Harry",
+        //     salary: 10,
+        //     channel: "CodeWithHarry",
+        //     "channel 2": "ProgrammingWithHarry",
+        // }
+        // console.log(employee);
+
+      //ARRAYS-
+        // let names = [1, 2, 4, "Harry", undefined];
+        // let names = new Array(41, 2, 4, "Harry", undefined);
+        let names = ["Denzel", "vivek","vishnu", "Harry", "lawrence"];
+        let names2 = ["suar", "don","prabhu", "potter", "bishnoi"];
+        console.log(names.length);
+        names = names.sort();   // sorting only num data type values 
+
+        //Add and delete from end
+        names.push("this is pushed");
+        names.pop();
+
+        //Add and delete from start
+        names.unshift("15");
+        names.shift();
+
+        //convert to string - make a new string instead of changing array to string.
+        let convertedString = names.toString();
+        console.log(convertedString);
+
+        //concatinate - It also makes a new array
+        let con = names.concat(names2);
+
+        //slice - it does NOT changes in our original array.
+        //here last input is NON INCLUSIVE.
+        console.log(names.slice(0, 2));
+
+        //splice - It CHANGES our original array
+        console.log(names2.splice(1,2,"karan","poojan"));
+        
+        console.log(con);
+    </script>
+</body>
+</html>

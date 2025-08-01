@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessing DOM elements</title>
+</head>
+
+<body>
+    <p id="name">Vishal</p>
+    <p class="element">Gupta</p>
+    <p class="element">Kumar</p>
+    <p class="element">shah</p>
+
+    <!-- HOW to access element of id's -->
+    <script>
+        // let a = document.getElementById("name");
+        let a = document.getElementById("name").innerHTML;
+        document.write(a);
+    </script>
+
+    <!-- HOW to access element of classes -->
+    <script>
+        // ---> This will give undefined value as index not declared
+        // let b = document.getElementsByClassName("element").innerHTML;
+        
+        let b = document.getElementsByClassName("element")[0].innerHTML;
+        let c = document.getElementsByClassName("element")[1].innerHTML;
+        let d = document.getElementsByClassName("element")[2].innerHTML;
+        document.write(b);
+        document.write(c);
+        document.write(d);
+    </script>
+    <br>
+
+    <!-- HOW to access elements of tag names -->
+    <script>
+        var tag = document.getElementsByTagName("p")[0].innerHTML;
+        document.write(tag);
+    </script>
+    <br>
+
+    <!-- HOW to access first elements -->
+    <script>
+        var firstElement = document.querySelector("p").innerHTML;
+        document.write(firstElement);
+    </script>
+</body>
+
+</html>

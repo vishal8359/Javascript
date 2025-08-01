@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>child in dom</title>
+</head>
+<body>
+    <p id="Name">Vishal</p>
+    <p class="element">Gupta</p>
+    <p class="element">Kumar</p>
+    <p class="element">shah</p>
+
+    <ul>
+        <li>Like</li>
+        <li>Share</li>
+        <li>Subscribe</li></ul>
+
+    <!-- Access children of body -->
+    <script>
+        var child = document.body.children;
+        console.log(child);
+
+        // Adding children to body 
+        let para = document.createElement("p");
+        let text = document.createTextNode("This is a new paragraph");
+        para.appendChild(text);
+        console.log(para);
+
+        document.body.appendChild(para);
+
+        // Accessing first and last child 
+        var list = document.querySelector("ul");
+        console.log(list);
+
+        console.log(list.firstChild);   // gives '#text' as there are spaces between elements and ul tag.
+        console.log(list.lastChild);
+
+        //Accessing siblings and parents
+        var firstsibling = Name.nextElementSibling.nextElementSibling;
+        console.log(firstsibling);
+
+        console.log(list.parentNode);
+    </script>
+
+    
+</body>
+</html>
